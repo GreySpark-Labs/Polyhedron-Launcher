@@ -1,0 +1,3 @@
+# Cargo's own git client can't use every kind of GitHub login, such as that of the GitHub CLI.
+[net]
+git-fetch-with-cli = true

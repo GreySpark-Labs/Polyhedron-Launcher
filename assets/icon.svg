@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1024 1024">
+  <defs>
+    <linearGradient id="b" x2="0" y2="1"><stop stop-color="#3a3f3a"/><stop offset="1" stop-color="#171a17"/></linearGradient>
+  </defs>
+  <rect x="100" y="100" width="824" height="824" rx="186" fill="url(#b)"/>
+  <!-- An icosahedron seen from the front. -->
+  <g stroke="#1b2417" stroke-width="10" stroke-linejoin="round">
+    <path fill="#c9f5a4" d="M512 222L340 612 684 612z" transform="translate(0 -20)"/>
+    <path fill="#a9e672" d="M512 202L261 347 340 592z"/>
+    <path fill="#8fd353" d="M512 202L763 347 684 592z"/>
+    <path fill="#7cc03f" d="M261 347L261 637 340 592z"/>
+    <path fill="#69aa31" d="M763 347L763 637 684 592z"/>
+    <path fill="#5c9a2a" d="M261 637L512 782 340 592z"/>
+    <path fill="#4b8420" d="M763 637L512 782 684 592z"/>
+    <path fill="#6fb236" d="M340 592L684 592 512 782z"/>
+  </g>
+</svg>
